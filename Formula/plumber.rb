@@ -4,13 +4,13 @@
 class Plumber < Formula
   desc "CI/CD security scanner for GitLab and GitHub pipelines"
   homepage "https://getplumber.io"
-  version "0.7.31"
+  version "0.7.32"
   license "MPL-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/getplumber/plumber/releases/download/v#{version}/plumber-darwin-arm64"
-      sha256 "c6aabca80b5a877aad0414776ea02ced4ed580900aa9539fcfdda4126cd3fb15"
+      sha256 "186bfcfb9eda2def2ea9578f6739380a2aa71611c6f53d8b2b5727afd427b1df"
 
       def install
         bin.install "plumber-darwin-arm64" => "plumber"
@@ -19,7 +19,7 @@ class Plumber < Formula
 
     on_intel do
       url "https://github.com/getplumber/plumber/releases/download/v#{version}/plumber-darwin-amd64"
-      sha256 "9d2a103387ad0a9f75611d72c1c1844ef5cf74a395dc04c19fd642553d88070e"
+      sha256 "b5c200e033e6698b0470b1019290b42d4fc4c96434f83d4acf905a44c435e2a2"
 
       def install
         bin.install "plumber-darwin-amd64" => "plumber"
@@ -30,7 +30,7 @@ class Plumber < Formula
   on_linux do
     on_arm do
       url "https://github.com/getplumber/plumber/releases/download/v#{version}/plumber-linux-arm64"
-      sha256 "24709bbc6b227711a4c2d1a4bf69c152e16aa030619943fbdbf161d832c347fe"
+      sha256 "f39ba82b1bbafca63f549d1f93dae05996d1e57087af282d3b6217d4fc9c2c87"
 
       def install
         bin.install "plumber-linux-arm64" => "plumber"
@@ -39,7 +39,7 @@ class Plumber < Formula
 
     on_intel do
       url "https://github.com/getplumber/plumber/releases/download/v#{version}/plumber-linux-amd64"
-      sha256 "db68586515c8c45265155bad53639e66f69b01633ad016b36f4377dd508da666"
+      sha256 "5e7b660cf12be7b1614d32dc1cf80f3b63cc5464147c264aa7b30203ea1d41f8"
 
       def install
         bin.install "plumber-linux-amd64" => "plumber"
